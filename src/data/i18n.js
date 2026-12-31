@@ -125,7 +125,7 @@ export const TRANSLATIONS = {
         role: 'Systems Engineer & Dev', based: 'Freelancing since 2023', since: '“Everything is possible.”',
         aboutTitle: 'About Me.',
         bio: "I'm Leonardo, a final-year Systems Engineering student at UNIMINUTO and a full-stack developer.",
-        bio2: 'Since May 2026 I intern at Capital Salud EPS-S, building automation, data and AI solutions for the Strategy & Planning-Quality team: SABIA, an internal RAG and Power BI dashboards on SQL Server. I work with React, Vue 3 and Node.js, focused on clean code, UI/UX and performance.',
+        bio2: 'I am a Data Analysis Assistant in the Strategy & Planning Department at Capital Salud EPS-S, where I build and deploy dashboards in Python and support ETL, automation and AI work. I joined as an intern in May 2026 and built SABIA, an internal RAG and Power BI dashboards on SQL Server. I work with React, Vue 3 and Node.js, focused on clean code, UI/UX and performance.',
         resume: 'Download resume ↓',
         stackLabel: 'STACK',
         stats: [
@@ -136,12 +136,27 @@ export const TRANSLATIONS = {
         ],
         timelineLabel: 'Experience & education',
         timeline: [
+            { period: "2026–now", title: 'Data Analysis Assistant', org: 'Capital Salud EPS-S' },
             { period: "2026", title: 'Systems Engineering Intern', org: 'Capital Salud EPS-S' },
-            { period: "2023–now", title: 'Freelance Web Developer', org: 'Independent' },
+            { period: "2023–2025", title: 'Freelance Web Developer', org: 'Independent' },
             { period: "2022–2027", title: 'Systems Engineering', org: 'UNIMINUTO' },
         ],
-        experienceLabel: 'WHAT I ACHIEVED',
+        experienceLabel: 'ROLES & ACHIEVEMENTS',
         experience: [
+            {
+                role: 'Data Analysis Assistant',
+                company: 'Capital Salud EPS-S · Strategy & Planning',
+                period: 'Since Nov 2026',
+                achievements: [
+                    'Design, build and deploy the insurer’s actuarial dashboards in Python for the department and senior management (authorizations, provider claims and financial statements for financial planning).',
+                    'Support the construction and maintenance of databases and ETL processes with SQL queries, stored procedures and Python, looking after data quality, integrity and availability.',
+                    'Support the design of intermediate processing layers and aggregated tables that optimize data models and Power BI dashboards.',
+                    'Automate data cleaning, transformation, consolidation and validation with SQL Server and Python to produce reports and analytical inputs.',
+                    'Support the development and improvement of AI tools, including SABIA, the internal assistant I built as an intern: content structuring, query configuration and procedure automation.',
+                    'Support the integration of data sources and information systems through APIs, together with the Technology Department and other areas.',
+                    'Support the department’s records management: physical and digital files, version control, document inventories and retention schedules.',
+                ],
+            },
             {
                 role: 'Systems Engineering Intern',
                 company: 'Capital Salud EPS-S',
@@ -152,14 +167,14 @@ export const TRANSLATIONS = {
                     'Built an automatic management-report module from the Almera SGI Master Document List that shows the entity document status and flags gaps.',
                     'Optimized the Authorizations dashboard in Power BI on SQL Server: with an aggregated table and ETL, cut the source from 12.8 million records to about 300K rows.',
                     'Built two AI skills: one that generates standardized flowcharts (Mermaid) from the 224 procedures of the entity, and one that creates institutional presentations for specific audiences.',
-                    'Administer and configure Almera SGI across Document Management, Indicators, Improvement Plans, Integration Mechanisms, Projects and Audits.',
+                    'Administered and configured Almera SGI across Document Management, Indicators, Improvement Plans, Integration Mechanisms, Projects and Audits.',
                     'Analyzed the process map (75 nodes: 19 processes, 56 subprocesses) and the Master Document List (1,470 records) under ISO 9001:2015; found coding misalignment and proposed a five-stage core architecture with a phased roadmap.',
                 ],
             },
             {
                 role: 'Freelance Web Developer',
                 company: 'Independent · Remote',
-                period: 'Since Dec 2023',
+                period: '2023-2025',
                 achievements: [
                     'Designed and built 8+ responsive websites for small businesses and content creators with React, Vue 3 and Node.js, delivered on time and within scope.',
                     'Raised the average Lighthouse Performance score by 35+ points across 3 projects with image optimization, lazy loading and code splitting.',
@@ -209,7 +224,7 @@ export const TRANSLATIONS = {
         role: 'Ing. de Sistemas y Dev', based: 'Freelance desde 2023', since: '“Todo es posible.”',
         aboutTitle: 'Sobre mí.',
         bio: 'Soy Leonardo, estudiante de último año de Ingeniería de Sistemas en UNIMINUTO y desarrollador full-stack.',
-        bio2: 'Desde mayo de 2026 hago mi práctica en Capital Salud EPS-S, construyendo soluciones de automatización, datos e IA para la dirección de Estrategia y Planeacion-Calidad: SABIA, un RAG interno y tableros en Power BI sobre SQL Server. Trabajo con React, Vue 3 y Node.js, con foco en código limpio, UI/UX y rendimiento.',
+        bio2: 'Soy Auxiliar de Análisis de Datos en la Dirección de Estrategia y Planeación de Capital Salud EPS-S, donde desarrollo y despliego tableros en Python y apoyo procesos ETL, de automatización e IA. Entré como practicante en mayo de 2026 y construí SABIA, un RAG interno y tableros en Power BI sobre SQL Server. Trabajo con React, Vue 3 y Node.js, con foco en código limpio, UI/UX y rendimiento.',
         resume: 'Descargar CV ↓',
         stackLabel: 'STACK',
         stats: [
@@ -220,12 +235,27 @@ export const TRANSLATIONS = {
         ],
         timelineLabel: 'Experiencia y formación',
         timeline: [
+            { period: "2026–hoy", title: 'Auxiliar de Análisis de Datos', org: 'Capital Salud EPS-S' },
             { period: "2026", title: 'Practicante Ing. de Sistemas', org: 'Capital Salud EPS-S' },
-            { period: "2023–hoy", title: 'Desarrollador Web Freelance', org: 'Independiente' },
+            { period: "2023–2025", title: 'Desarrollador Web Freelance', org: 'Independiente' },
             { period: "2022–2027", title: 'Ingeniería de Sistemas', org: 'UNIMINUTO' },
         ],
-        experienceLabel: 'LO QUE LOGRÉ',
+        experienceLabel: 'FUNCIONES Y LOGROS',
         experience: [
+            {
+                role: 'Auxiliar de Análisis de Datos',
+                company: 'Capital Salud EPS-S · Estrategia y Planeación',
+                period: 'Desde Nov 2026',
+                achievements: [
+                    'Diseño, desarrollo y despliegue de tableros actuariales de la EPS en Python para la Dirección y Gerencia (autorizaciones, radicaciones y estados financieros para planeación financiera).',
+                    'Apoyo la construcción y el mantenimiento de bases de datos y procesos ETL con consultas SQL, procedimientos almacenados y Python, cuidando la calidad, integridad y disponibilidad de la información.',
+                    'Apoyo el diseño de capas intermedias de procesamiento y tablas agregadas que optimizan los modelos de datos y tableros de Power BI.',
+                    'Automatizo la depuración, transformación, consolidación y validación de datos con SQL Server y Python para generar reportes e insumos analíticos.',
+                    'Apoyo el desarrollo y la mejora de herramientas de IA, incluido SABIA, el asistente interno que desarrollé como practicante: estructuración de contenidos, parametrización de consultas y automatización de procedimientos.',
+                    'Apoyo la integración de fuentes y sistemas de información mediante API, en articulación con la Dirección de Tecnología y las demás áreas.',
+                    'Apoyo la gestión documental de la Dirección: archivos físicos y digitales, control de versiones, inventarios documentales y tablas de retención.',
+                ],
+            },
             {
                 role: 'Practicante Ingeniero de Sistemas',
                 company: 'Capital Salud EPS-S',
@@ -236,14 +266,14 @@ export const TRANSLATIONS = {
                     'Desarrollé un módulo de informes gerenciales automáticos a partir del Listado Maestro de Documentos de Almera SGI, que muestra el estado documental de la entidad y genera alertas de brechas.',
                     'Optimicé el Tablero de Autorizaciones en Power BI sobre SQL Server: con una tabla agregada y procesos ETL reduje la fuente de 12,8 millones de registros a cerca de 300 mil filas.',
                     'Desarrollé dos skills de IA: una que genera diagramas de flujo estandarizados (Mermaid) a partir de los 224 procedimientos de la entidad y otra que crea presentaciones institucionales para audiencias específicas.',
-                    'Administro y parametrizo Almera SGI en Gestión Documental, Indicadores, Planes de Mejora, Mecanismos de Integración, Proyectos y Auditorías.',
+                    'Administré y parametricé Almera SGI en Gestión Documental, Indicadores, Planes de Mejora, Mecanismos de Integración, Proyectos y Auditorías.',
                     'Analicé el mapa de procesos (75 nodos: 19 procesos y 56 subprocesos) y el Listado Maestro de Documentos (1.470 registros) bajo ISO 9001:2015; detecté desalineación de codificación y propuse una arquitectura misional de cinco etapas con hoja de ruta por fases.',
                 ],
             },
             {
                 role: 'Desarrollador Web Freelance',
                 company: 'Independiente · Remoto',
-                period: 'Desde Dic 2023',
+                period: '2023-2025',
                 achievements: [
                     'Diseñé y desarrollé más de 8 sitios web responsivos para pequeños negocios y creadores de contenido con React, Vue 3 y Node.js, entregando a tiempo y dentro del alcance acordado.',
                     'Mejoré el puntaje promedio de Lighthouse Performance en más de 35 puntos en 3 proyectos con optimización de imágenes, lazy loading y code splitting.',
