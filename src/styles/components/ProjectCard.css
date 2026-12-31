@@ -103,6 +103,12 @@
 .pd-grid .pd-zoom:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .pd-grid .pd-zoom:last-child:nth-child(odd) img { aspect-ratio: 16 / 10; }
 
+/* Portrait screenshots, uncropped: rows of three; when two are left over, they open the grid as a wider pair */
+.pd-grid-mobile { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+.pd-grid-mobile .pd-zoom { grid-column: span 2; }
+.pd-grid-mobile .pd-zoom:first-child:nth-last-child(3n + 2),
+.pd-grid-mobile .pd-zoom:first-child:nth-last-child(3n + 2) + .pd-zoom { grid-column: span 3; }
+
 /* Right column */
 .pd-notes { display: flex; flex-direction: column; gap: 36px; }
 .pd-note { display: flex; flex-direction: column; gap: 8px; }

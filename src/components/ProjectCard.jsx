@@ -13,7 +13,7 @@ function ProjectCard({ project, goTo, detailed = false }) {
 
     return (
         <a href={`#${route}`} onClick={goTo(route)} className={detailed ? 'proj' : 'proj proj--feat'}>
-            <img src={project.cardImg} alt={project.shortName} className="proj-img" loading="lazy" />
+            <img src={project.cardImg} alt={project.shortName} className="proj-img" style={{ objectPosition: project.cardPosition }} loading="lazy" />
 
             <div className="proj-meta">
                 <span className="proj-name">
@@ -49,7 +49,7 @@ function DetailFacts({ project, t }) {
             <RevealText as="h1" className="display">{project.shortName}</RevealText>
 
             <div className="pd-thumb">
-                <img src={project.cardImg} alt="" />
+                <img src={project.cardImg} alt="" style={{ objectPosition: project.cardPosition }} />
                 <span className="muted">{project.categoryLabel}</span>
             </div>
 
@@ -164,10 +164,25 @@ export function ProjectDetail({ t, goTo, slug }) {
                     label={t.project.enlarge}
                     onOpen={setEnlargedImage}
                     className="pd-main"
+                    style={{ objectPosition: project.cardPosition }}
                 />
                 {project.gallery.length > 0 && (
                     <div className="pd-grid">
                         {project.gallery.map(src => (
+                            <ZoomableImage
+                                key={src}
+                                src={src}
+                                alt={project.shortName}
+                                label={t.project.enlarge}
+                                onOpen={setEnlargedImage}
+                                loading="lazy"
+                            />
+                        ))}
+                    </div>
+                )}
+                {project.mobileGallery.length > 0 && (
+                    <div className="pd-grid-mobile">
+                        {project.mobileGallery.map(src => (
                             <ZoomableImage
                                 key={src}
                                 src={src}

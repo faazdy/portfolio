@@ -22,14 +22,15 @@ const PROJECT_SCOPE = {
 // Every field is optional: anything left out is simply not shown.
 // Texts can be a plain string or { en, es }.
 //
-// 'PinGym - Gym Saas & Fitness App': {
+// 'Project name': {
 //     year: 2025,
 //     client: { en: 'Personal project', es: 'Proyecto personal' },
 //     role: 'Full-stack',
 //     objective: { en: '...', es: '...' },
 //     challenge: { en: '...', es: '...' },
 //     solution: { en: '...', es: '...' },
-//     gallery: ['/assets/content/projects/pingym/pingym-2.png', '/assets/content/projects/pingym/pingym-3.png'],
+//     gallery: ['/assets/content/projects/name/image2.png'], // widescreen screenshots
+//     mobileGallery: ['/assets/content/projects/name/mobile.png'], // portrait screenshots
 // },
 const PROJECT_DETAILS = {
     'SABIA': {
@@ -56,8 +57,30 @@ const PROJECT_DETAILS = {
             '/assets/content/projects/SABIA/image6.png',
         ],
     },
+    'PinGym - Gym Saas & Fitness App': {
+        year: 2026,
+        client: { en: 'Personal project', es: 'Proyecto personal' },
+        role: { en: 'Design & development', es: 'Diseño y desarrollo' },
+        objective: {
+            en: 'Bring gyms and people who train on their own into a single fitness app. Gyms use it as a SaaS where they register their trainers and clients, while independent users manage their routines and progress without being linked to any gym. It also includes separate admin panels for gym managers and for the managers of the app itself.',
+            es: 'Reunir en una sola app de fitness a los gimnasios y a quienes entrenan por su cuenta. Los gimnasios la usan como un SaaS donde registran a sus entrenadores y clientes, mientras que los usuarios independientes gestionan sus rutinas y avances sin estar vinculados a ningún gimnasio. Incluye además paneles de administración separados para quien gestiona el gimnasio y para quien gestiona la app.',
+        },
+        gallery: [
+            '/assets/content/projects/pingym/07-admin-inicio.png',
+            '/assets/content/projects/pingym/08-admin-clientes.png',
+            '/assets/content/projects/pingym/09-admin-progreso.png',
+            '/assets/content/projects/pingym/10-admin-casilleros.png',
+        ],
+        mobileGallery: [
+            '/assets/content/projects/pingym/02-movil-inicio.png',
+            '/assets/content/projects/pingym/03-movil-registrar.png',
+            '/assets/content/projects/pingym/04-movil-progreso.png',
+            '/assets/content/projects/pingym/05-movil-mi-gym.png',
+            '/assets/content/projects/pingym/06-movil-ejercicios.png',
+        ],
+    },
     'GenMax Academy': {
-        client: 'GenMax Academy',
+        client: 'GenMax Team',
         objective: {
             en: 'Present the academy and its training modules with a strong visual identity, and turn visitors into members of its WhatsApp community and its Skool platform.',
             es: 'Presentar la academia y sus módulos de formación con una identidad visual fuerte, y convertir a los visitantes en miembros de su comunidad de WhatsApp y su plataforma en Skool.',
@@ -309,7 +332,7 @@ export const TRANSLATIONS = {
         form: { name: 'Nombre', namePh: 'Juan', phone: 'Teléfono', msg: 'Mensaje', msgPh: 'Cuéntame de tu proyecto', send: 'Enviar', sending: 'Enviando…', thanks: 'Gracias, recibí tu mensaje. Te respondo pronto.', error: 'Algo salió mal. Intenta de nuevo o escríbeme por correo.' },
         descs: {
             'SABIA': 'Sistema de Automatización, Base de información e Inteligencia Artificial del área de Calidad de Capital Salud: un asistente web que responde con la documentación de Almera SGI, skills de Claude que generan presentaciones institucionales y diagramas de flujo, e informes que corren en el navegador.',
-            'PinGym - Gym Saas & Fitness App': 'App de gestión para gimnasios (Gym as a Service): sedes, clientes, planes, rutinas, asistencia, lockers y comunicaciones. Los clientes se registran (incluso por QR) y ven sus rutinas, progreso y asistencia.',
+            'PinGym - Gym Saas & Fitness App': 'App de fitness para gimnasios y para quienes entrenan por su cuenta. Los gimnasios gestionan sedes, entrenadores, clientes, planes, rutinas, asistencia, casilleros y comunicaciones, y los clientes pueden registrarse por QR. Los usuarios independientes gestionan sus rutinas y avances sin estar vinculados a un gimnasio.',
             'QRMe - QR Generator App': 'Generador de códigos QR ligero y rápido hecho con Vue y Sass. Crea QR personalizados en segundos, previsualízalos y descárgalos en PNG de alta calidad.',
             'UInspired': 'Colección curada de componentes UI modulares, interfaces interactivas y exploraciones de diseño inspiradas en landing pages modernas.',
             'KapleCSS - CSS Minimal Framework': 'Framework CSS minimalista basado en design tokens: una única fuente de verdad para colores, tipografía y espaciado que mantiene cada proyecto coherente desde el primer día.',
@@ -343,5 +366,6 @@ export const localizeProjects = (t) => projects.map(project => {
         challenge: inLanguage(details.challenge, t.lang),
         solution: inLanguage(details.solution, t.lang),
         gallery: details.gallery ?? [],
+        mobileGallery: details.mobileGallery ?? [],
     }
 })

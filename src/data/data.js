@@ -45,10 +45,11 @@ export const projects = [
     {
        id: uuid(),
         nameProject: 'PinGym - Gym Saas & Fitness App',
-        description: 'PinGym is a management application for gyms (Gym as a Service). It allows a gym to manage its facilities, clients, membership plans, workout routines, attendance, lockers, and communications, and it allows clients to register (including via QR), view their routines, progress, and attendance.',
+        description: 'Fitness app for gyms and for people who train on their own. Gyms manage their facilities, trainers, clients, membership plans, routines, attendance, lockers, and communications, and clients can register via QR. Independent users manage their routines and progress without being linked to a gym.',
         stack:[Vue, CSS, Express, PsSQL],
-        techStack: ["Vue", "CSS", "Express", "PostgreSQL"],
-        cardImg: "/assets/content/projects/pingym/pingym.png",
+        techStack: ["Vue", "CSS", "Express", "PostgreSQL", "Supabase", "Render"],
+        cardImg: "/assets/content/projects/pingym/01-portada.png",
+        cardPosition: "left top", // keeps the logo and title visible when the cover is cropped
         url: 'https://pingym.vercel.app/' 
     },
     {
